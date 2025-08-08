@@ -1,102 +1,165 @@
+// app/page.js
 import Image from "next/image";
+import {
+  FaPodcast,
+  FaMicrophoneAlt,
+  FaVideo,
+  FaUsers,
+  FaWhatsapp,
+  FaRegStar,
+} from "react-icons/fa";
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.js
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+    <div className="flex flex-col min-h-screen bg-gray-950 text-white">
+      {/* Header */}
+      <header className="bg-gradient-to-r from-purple-800 via-indigo-700 to-purple-800 py-6 flex flex-col items-center shadow-lg px-4 text-center">
+        <div className="flex items-center gap-3">
+          <FaPodcast size={40} />
+          <h1 className="text-3xl font-extrabold tracking-wide">
+            PodcastHouse
+          </h1>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
+        <p className="mt-2 text-sm text-gray-200 font-light">
+          Podcast Space for rent in Hyderabad
+        </p>
+      </header>
+
+      {/* Hero Section */}
+      <section className="relative bg-gradient-to-r from-black via-purple-900 to-black py-20 px-6 text-center">
+        <h2 className="text-4xl md:text-5xl font-extrabold mb-4">
+          🎙 Turn Your Podcast Dreams into Reality
+        </h2>
+        <p className="max-w-2xl mx-auto text-lg text-gray-300">
+          Professional studio space, premium equipment, and expert guidance —
+          all in one place.
+        </p>
+      </section>
+
+      {/* About Section */}
+      <section className="py-16 px-6 text-center max-w-5xl mx-auto">
+        <h3 className="text-3xl font-bold mb-4 text-purple-400">About Us</h3>
+        <p className="text-gray-300 mb-8">
+          Based in Hyderabad, PodcastHouse is designed for creators who want the
+          best. We offer a quiet, soundproof space with top-tier audio and video
+          gear, so your podcast sounds and looks professional every time.
+          Whether you’re just starting out or running a full production, we’re
+          here to help you shine.
+        </p>
+      </section>
+
+      {/* Services */}
+      <section className="bg-gradient-to-b from-gray-900 to-gray-950 py-16 px-6">
+        <h3 className="text-3xl font-bold text-center mb-12 text-purple-400">
+          Our Services
+        </h3>
+        <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+          {[
+            {
+              icon: <FaMicrophoneAlt size={40} className="text-pink-400" />,
+              title: "Pro Audio Gear",
+              desc: "Record with high-end microphones for crystal clear sound.",
+            },
+            {
+              icon: <FaVideo size={40} className="text-blue-400" />,
+              title: "HD Video Capture",
+              desc: "Capture your podcast in stunning high definition.",
+            },
+            {
+              icon: <FaUsers size={40} className="text-green-400" />,
+              title: "Guest-Friendly Space",
+              desc: "Comfortable seating for you and your guests.",
+            },
+          ].map((service, i) => (
+            <div
+              key={i}
+              className="bg-gray-800 hover:bg-purple-800 transition-all duration-300 rounded-xl p-6 text-center shadow-xl hover:scale-105"
+            >
+              <div className="mb-4 flex justify-center">{service.icon}</div>
+              <h4 className="text-xl font-semibold mb-2">{service.title}</h4>
+              <p className="text-gray-300">{service.desc}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Gear Images */}
+      <section className="py-16 px-6">
+        <h3 className="text-3xl font-bold text-center mb-12 text-purple-400">
+          Our Gear
+        </h3>
+        <div className="flex flex-wrap gap-8 justify-center">
+          {[
+            { src: "/sony.webp", alt: "Sony Camera", label: "Sony Camera" },
+            {
+              src: "/rode.webp",
+              alt: "High Quality Microphone",
+              label: "High-Quality Mic",
+            },
+          ].map((item, i) => (
+            <div
+              key={i}
+              className="bg-gray-800 p-4 rounded-xl shadow-lg hover:scale-105 transition-all duration-300"
+            >
+              <Image
+                src={item.src}
+                alt={item.alt}
+                width={320}
+                height={220}
+                className="rounded-lg object-cover"
+              />
+              <p className="mt-3 font-semibold text-center">{item.label}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Testimonials */}
+      <section className="bg-gradient-to-b from-gray-900 to-gray-950 py-16 px-6">
+        <h3 className="text-3xl font-bold text-center mb-12 text-purple-400">
+          What Our Clients Say
+        </h3>
+        <div className="max-w-5xl mx-auto grid md:grid-cols-2 gap-8">
+          {[
+            {
+              review:
+                "The best podcast studio in Hyderabad! Everything from equipment to ambiance is top-notch.",
+              name: "Ravi, Podcaster",
+            },
+            {
+              review:
+                "The staff was so supportive. They made sure our first recording was smooth.",
+              name: "Ananya, Creator",
+            },
+          ].map((t, i) => (
+            <div
+              key={i}
+              className="bg-gray-800 p-6 rounded-xl shadow-lg hover:bg-purple-800 transition-all duration-300"
+            >
+              <FaRegStar className="text-yellow-400 mb-3" size={24} />
+              <p className="text-gray-300 italic mb-4">"{t.review}"</p>
+              <p className="font-semibold">{t.name}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-gradient-to-r from-purple-800 via-indigo-700 to-purple-800 text-center py-8 px-4 text-sm">
+        <p className="mb-2 font-semibold">
+          📍 Flat 401, VNR Royal Apartments, Street - 12, Nallakunta, Hyderabad
+          - 500044
+        </p>
+        <p className="mb-2 flex justify-center items-center gap-2">
+          <FaWhatsapp /> WhatsApp/Call:{" "}
+          <a href="https://wa.me/917995914765" className="underline">
+            7995914765
+          </a>
+        </p>
+        <p>📧 Email: contact@podcasthouse.com</p>
+        <p className="mt-4 text-gray-200">
+          © {new Date().getFullYear()} PodcastHouse. All rights reserved.
+        </p>
       </footer>
     </div>
   );
